@@ -1,0 +1,28 @@
+fastapi
+uvicorn[standard]
+pydantic
+slowapi
+python-multipart
+httpx
+
+# ML inference
+scikit-learn
+xgboost
+joblib
+numpy
+
+# Explainability
+shap
+lime
+
+# Monitoring
+prometheus-fastapi-instrumentator
+
+# Utilities
+redis
+python-dotenv
+structlog
+bleach
+
+# Web search
+googlesearch-python

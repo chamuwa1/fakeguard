@@ -1,0 +1,29 @@
+scikit-learn
+xgboost
+imbalanced-learn
+joblib
+numpy
+pandas
+scipy
+
+# NLP
+nltk
+spacy
+
+# Deep Learning (optional, comment out if no GPU)
+# torch
+# transformers
+# datasets
+# accelerate
+
+# Explainability
+shap
+lime
+
+# Visualization
+matplotlib
+seaborn
+
+# Utilities
+tqdm
+python-dotenv
